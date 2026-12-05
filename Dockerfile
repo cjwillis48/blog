@@ -1,4 +1,4 @@
-FROM ghost:6.73.0
+FROM ghost:6.81.2
 
 # Ghost 6 ships a built-in S3 storage adapter (S3Storage, AWS SDK v3), configured
 # by storage__S3Storage__* env vars in k8s/deployment.yml. The community
